@@ -24,3 +24,8 @@
 
     1. No _RPS_ enviado, o elemento **CodigoCnae** conta com um valor inválido para o número do **CNAE**.
         1. Verificar o item: [#6](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L40)
+
+5. **"Formato da competência inválido!"**
+
+    1. No _RPS_ enviado, o elemento **Competencia** conta com um valor inválido.
+        1. Verificar o item: [#7](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L22)
