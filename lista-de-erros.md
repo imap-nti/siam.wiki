@@ -3,7 +3,7 @@
     1. O **CPF** ou **CNPJ** do prestador informado, não foi encontrado na base do _SIAM_.
         1. Verificar os itens: [#1](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L6) e [#2](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L49)
 
-    2. O Cliente não está habilitado no _SIAM_ para o **envio de notas fiscais eletrônicas**.
+    2. O Prestador não está habilitado no _SIAM_ para o **envio de notas fiscais eletrônicas**.
 
 2. **"Não foi possível realizar a inclusão do Lote por conta da existência de um lote com mesmo número!"**
 
