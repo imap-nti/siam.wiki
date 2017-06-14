@@ -29,3 +29,9 @@
 
     1. No _RPS_ enviado, o elemento **Competencia** conta com um valor inválido.
         1. Verificar o item: [#7](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L22)
+
+6. **"Não foi possível realizar a inclusão da NFSE por conta da existência de múltiplos prestadores no lote enviado!"**
+
+    1. No _RPS_ ou lote enviado, o elemento **Prestador** deverá ser preenchido com o mesmo CPF ou CNPJ definido no elemento **LoteRps**.
+        1. Verificar o item **LoteRps** em: [#8](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L3-L7)
+        2. Verificar o item **Prestador** em: [#9](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L47-L52)
