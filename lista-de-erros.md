@@ -40,3 +40,8 @@
 
     1. No _RPS_ enviado, o elemento **CpfCnpj** ou **DocumentoEstrangeiro** deverá constar aninhado ao elemento **IdentificacaoTomador**.
         1. Verificar o item: [#10](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L54-L58)
+
+8. **"Informe o CodigoPais do tomador!"**
+
+    1. Para o caso do tomador possuir um **DocumentoEstrangeiro**, o elemento **CodigoPais** deverá constar obrigatóriamente no elemento **Endereço** do **Tomador**.
+        1. Verificar o item: [#11](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L67)
