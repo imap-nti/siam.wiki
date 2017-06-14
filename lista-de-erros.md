@@ -7,15 +7,20 @@
 
 2. **"Não foi possível realizar a inclusão do Lote por conta da existência de um lote com mesmo número!"**
 
-    1. No lote de RPS enviado, o elemento **NumeroLote** consta na base do _SIAM_ como sendo de um envio anterior.
+    1. No lote de _RPS_ enviado, o elemento **NumeroLote** consta na base do _SIAM_ como sendo de um envio anterior.
         1. Verificar o item: [#3](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L4)
 
 3. **"Item de servico inválido!"**
 
-    1. No RPS enviado, o elemento **ItemListaServico** está formatado incorretamente e/ou conta com um valor inválido.
+    1. No _RPS_ enviado, o elemento **ItemListaServico** está formatado incorretamente e/ou conta com um valor inválido.
         1. Verificar o item: [#4](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L39)
 
 4. **"Não foi possível realizar a inclusão da NFSE por conta da inexistência do município de prestação."**
 
-    1. No RPS enviado, o elemento **CodigoMunicipio** conta com um valor inválido para o número do município.
+    1. No _RPS_ enviado, o elemento **CodigoMunicipio** conta com um valor inválido para o número do município.
         1. Verificar o item: [#5](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L42)
+
+5. **"Não foi possível realizar a inclusão da NFSE por conta da inexistência do CNAE informado!"**
+
+    1. No _RPS_ enviado, o elemento **CodigoCnae** conta com um valor inválido para o número do **CNAE**.
+        1. Verificar o item: [#6](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L40)
