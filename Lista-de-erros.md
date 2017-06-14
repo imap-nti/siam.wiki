@@ -1,0 +1,11 @@
+1. **"Prestador não foi encontrado!"**
+
+    1. O **CPF** ou **CNPJ** do prestador informado, não foi encontrado na base do _SIAM_.
+        1. Verificar os itens: [#1](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L6) e [#2](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L49)
+
+    2. O Cliente não está habilitado no _SIAM_ para o **envio de notas fiscais eletrônicas**.
+
+2. **"Não foi possível realizar a inclusão do Lote por conta da existência de um lote com mesmo número!"**
+
+    1. No lote de RPS enviado, o item **NumeroLote** consta na base do _SIAM_ como sendo de um envio anterior.
+        1. Verificar o item: [#3](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L4)
