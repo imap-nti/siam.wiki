@@ -35,3 +35,8 @@
     1. No _RPS_ ou lote enviado, o elemento **Prestador** deverá ser preenchido com o mesmo CPF ou CNPJ definido no elemento **LoteRps**.
         1. Verificar o item **LoteRps** em: [#8](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L3-L7)
         2. Verificar o item **Prestador** em: [#9](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L47-L52)
+
+7. **"Informe o CpfCnpj ou DocumentoEstrangeiro do Tomador!"**
+
+    1. No _RPS_ enviado, o elemento **CpfCnpj** ou **DocumentoEstrangeiro** deverá constar aninhado ao elemento **IdentificacaoTomador**.
+        1. Verificar o item: [#10](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L54-L58)
