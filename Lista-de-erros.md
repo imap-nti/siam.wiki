@@ -5,7 +5,6 @@
 
     2. O Cliente não está habilitado no _SIAM_ para o **envio de notas fiscais eletrônicas**.
 
-
 2. **"Não foi possível realizar a inclusão do Lote por conta da existência de um lote com mesmo número!"**
 
     1. No lote de RPS enviado, o item **NumeroLote** consta na base do _SIAM_ como sendo de um envio anterior.
