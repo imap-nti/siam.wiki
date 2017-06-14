@@ -9,3 +9,8 @@
 
     1. No lote de RPS enviado, o item **NumeroLote** consta na base do _SIAM_ como sendo de um envio anterior.
         1. Verificar o item: [#3](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L4)
+
+3. **"Item de servico inválido!"**
+
+    1. No RPS enviado, o item **ItemListaServico** está formatado incorretamente e/ou conta com um valor inválido.
+        1. Verificar o item: [#4](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L39)
