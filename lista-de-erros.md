@@ -14,3 +14,8 @@
 
     1. No RPS enviado, o elemento **ItemListaServico** está formatado incorretamente e/ou conta com um valor inválido.
         1. Verificar o item: [#4](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L39)
+
+4. **"Não foi possível realizar a inclusão da NFSE por conta da inexistência do município de prestação."**
+
+    1. No RPS enviado, o elemento **CodigoMunicipio** conta com um valor inválido para o número do município.
+        1. Verificar o item: [#4](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L42)
