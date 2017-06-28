@@ -7,12 +7,12 @@
 
 3. Selecione o certificado instalado no primeiro passo, na caixa de diálogo exibida pelo navegador e clique em OK.
 
-![Selecione o certificado do prestador.](https://github.com/imap-nti/siam/blob/master/images/selection.png)
+[![Selecione o certificado do prestador.](https://github.com/imap-nti/siam/blob/master/images/selection.png)](https://github.com/imap-nti/siam/blob/master/images/selection.png)
 
 4. Ao final da verificação, deverá ser apresentada a seguinte página.
 
-![Sucesso!](https://github.com/imap-nti/siam/blob/master/images/success.png)
+[![Sucesso!](https://github.com/imap-nti/siam/blob/master/images/success.png)](https://github.com/imap-nti/siam/blob/master/images/success.png)
 
 5. Caso o certificado selecionado seja inválido ou o **Prestador** não tenha sido devidamente habilitado no _SIAM_ para a emissão de notas fiscais via web-service, será apresentada a seguinte página de erro.
 
-![Erro.](https://github.com/imap-nti/siam/blob/master/images/error.png)
+[![Erro.](https://github.com/imap-nti/siam/blob/master/images/error.png)](https://github.com/imap-nti/siam/blob/master/images/error.png)
