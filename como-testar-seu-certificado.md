@@ -8,7 +8,7 @@
 
 ![Selecione o certificado do prestador.](https://github.com/imap-nti/siam/blob/master/images/selection.png)
 
-4. Ao final da verificação, será apresentada a seguinte página.
+4. Ao final da verificação, deverá ser apresentada a seguinte página.
 
 ![Sucesso!](https://github.com/imap-nti/siam/blob/master/images/success.png)
 
