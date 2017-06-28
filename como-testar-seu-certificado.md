@@ -1,8 +1,9 @@
 1. Instale o certificado digital do **Prestador** em sua máquina conforme o exemplo abaixo.
     * [https://support.quovadisglobal.com/kb/a66/how-do-i-install-a-digital-certificate-onto-windows-7.aspx](https://support.quovadisglobal.com/kb/a66/how-do-i-install-a-digital-certificate-onto-windows-7.aspx)
 
-2. Navegue até o seguinte endereço no navegador de sua preferência.
+2. Navegue até um dos seguintes endereços no navegador de sua preferência.
     * [https://ws.imap.org.br/siam/nfse.svc?wsdl](https://ws.imap.org.br/siam/nfse.svc?wsdl)
+    * [https://homologacao.imap.org.br/siam/nfse.svc?wsdl](https://homologacao.imap.org.br/siam/nfse.svc?wsdl)
 
 3. Selecione o certificado instalado no primeiro passo, na caixa de diálogo exibida pelo navegador e clique em OK.
 
