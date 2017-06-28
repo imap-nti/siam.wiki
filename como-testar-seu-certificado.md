@@ -11,3 +11,7 @@
 4. Ao final da verificação, será apresentada a seguinte página.
 
 ![Sucesso!](https://github.com/imap-nti/siam/blob/master/images/success.png)
+
+5. Caso o certificado selecionado seja inválido ou o **Prestador** não tenha sido devidamente habilitado no _SIAM_ para a emissão de notas fiscais via web-service, será apresentada a seguinte página de erro.
+
+![Erro.](https://github.com/imap-nti/siam/blob/master/images/error.png)
