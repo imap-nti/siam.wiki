@@ -1,4 +1,4 @@
-Para a realização do envio de RPS com "**Tomador Estrangeiro**", será necessária a substituição da _TAG_ "**CpfCnpj**" por "**DocumentoEstrangeiro**" conforme o exemplo abaixo. 
+Para a realização do envio de _RPS_ com "**Tomador Estrangeiro**", será necessária a substituição da _TAG_ "**CpfCnpj**" por "**DocumentoEstrangeiro**" conforme o exemplo abaixo. 
 
 ***
 
