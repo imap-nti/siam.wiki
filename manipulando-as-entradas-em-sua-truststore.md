@@ -1,4 +1,4 @@
-1. Verifique na ferramenta de gerenciamento de chave e certificado instalada em sua máquina **(keytool)**, a existência das entradas do(s) certificados necessários ao envio de sua requisição.
+1. Verifique na _Ferramenta de Gerenciamento de Chave e Certificado **(keytool)**_ instalada em sua máquina, a existência das entradas do(s) certificados necessários ao envio de sua requisição.
 
     `C:\> keytool -list -keystore "C:\caminho_para_minha_trustStore\cacerts"`
 
