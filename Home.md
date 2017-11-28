@@ -1,6 +1,10 @@
 ## Bem vindo ao SIAM nfse-ws wiki!
 
-Neste portal, você irá obter as informações necessárias para realizar a transmissão de notas fiscais eletrônicas através do [_web service_](https://www.google.com.br/search?q=webservice) provido pelo [SIAM](https://siam.org.br).
+Neste portal, você irá obter as informações necessárias para realizar a manipulação de notas fiscais eletrônicas através do [_web service_](https://www.google.com.br/search?q=webservice) provido pelo [SIAM](https://siam.org.br).
 
-As operações disponibilizadas para esta integração são:
-1. 
+As operações disponibilizadas são as [seguintes](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L42-L46):
+
+* [Validação](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L42) dos xmls.
+* [Envio](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L44) do RPS.
+* [Consulta](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L45) das notas existentes.
+* [Cancelamento](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L46) de notas fiscais.
