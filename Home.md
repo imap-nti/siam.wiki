@@ -8,3 +8,7 @@ As operações disponibilizadas são as [seguintes](https://github.com/imap-nti/
 * [Envio](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L44) do RPS.
 * [Consulta](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L45) das notas existentes.
 * [Cancelamento](https://github.com/imap-nti/siam/blob/master/java/siam_client/src/siam_client/Siam_client.java#L46) de notas fiscais.
+
+Para a homologação de seu cliente, você poderá utilizar o seguinte ambiente: [https://homologacao.imap.org.br/siam/nfse.svc](https://homologacao.imap.org.br/siam/Nfse.svc?wsdl)
+
+Até!
