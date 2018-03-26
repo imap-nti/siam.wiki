@@ -11,6 +11,8 @@ As operações disponibilizadas são as [seguintes](https://github.com/imap-nti/
 
 Para a homologação de seu cliente, você poderá utilizar o seguinte ambiente: [https://homologacao.imap.org.br/siam/nfse.svc](https://homologacao.imap.org.br/siam/Nfse.svc?wsdl)
 
+Para o envio em produção, você poderá utilizar o seguinte ambiente: [https://ws.imap.org.br/siam/nfse.svc](https://ws.imap.org.br/siam/nfse.svc?wsdl)
+
 Será necessária também, a ativação do seu prestador e utilização de certificado digital [ICP-Brasil](http://www.iti.gov.br/icp-brasil) correspondente, para comunicação com os ambientes de homologação e produção.
 
 Até!
