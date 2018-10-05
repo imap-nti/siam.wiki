@@ -50,4 +50,4 @@
 
     1. Para o caso do tomador possuir um **DocumentoEstrangeiro**, o elemento **CodigoPais** deverá constar obrigatóriamente no elemento **Endereço** do **Tomador**.
         1. Verificar o item: [#12](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L67)
-        2. Verificar a sessão: [#13](https://github.com/imap-nti/siam#update)
+        2. Verificar a sessão: [#13](https://github.com/imap-nti/siam/wiki/tomador-estrangeiro)
