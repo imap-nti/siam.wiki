@@ -13,7 +13,7 @@
 3. **"Não foi possível realizar a inclusão do RPS por conta da existência de um RPS com mesmo numero/serie para este prestador."**
 
     1. No lote de _RPS_ enviado, os elementos **Numero**/**Serie** constam na base do _SIAM_ como sendo de um envio anterior.
-        1. Verificar o item: [#4](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L15,L16)
+        1. Verificar os itens: [#4](https://github.com/imap-nti/siam/blob/master/xml/EnviarLoteRpsSincronoEnvio.xml#L15,L16)
 
 4. **"Item de servico inválido!"**
 
