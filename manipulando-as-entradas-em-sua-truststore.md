@@ -5,7 +5,7 @@
 [![Verificar Certificados](https://github.com/imap-nti/siam/blob/master/images/verificar%20certificados.png)](https://github.com/imap-nti/siam/blob/master/images/verificar%20certificados.png)
 
 
-2. Caso não tenha as devidas entradas em sua truststore, [baixe](https://github.com/imap-nti/siam/tree/master/truststore#keytool) e instale os certificados como no seguinte exemplo:
+2. Caso não tenha as devidas entradas em sua truststore, [baixe o certificado atual](https://github.com/imap-nti/siam/wiki/baixando-o-certificado) e [instale](https://github.com/imap-nti/siam/tree/master/truststore#keytool) como no seguinte exemplo:
 
     `C:\> keytool -import -noprompt -trustcacerts -file "C:\homologacao.imap.org.br.cer" -keystore "C:\caminho_para_minha_trustStore\cacerts" -storepass changeit -alias homologacao.imap.org.br`
 
