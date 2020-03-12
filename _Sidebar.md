@@ -2,3 +2,4 @@
 * [lista de erros](https://github.com/imap-nti/siam/wiki/lista-de-erros)
 * [tomador estrangeiro](https://github.com/imap-nti/siam/wiki/tomador-estrangeiro)
 * [setup truststore](https://github.com/imap-nti/siam/wiki/manipulando-as-entradas-em-sua-truststore)
+* [baixando o certificado do servidor](https://github.com/imap-nti/siam/wiki/baixando-o-certificado)
